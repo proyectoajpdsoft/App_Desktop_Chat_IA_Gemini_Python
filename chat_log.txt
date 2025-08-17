@@ -1,0 +1,21 @@
+[2025-08-03 13:02:10] Aplicación iniciada
+[2025-08-08 18:07:10] Aplicación iniciada
+[2025-08-08 18:07:20] Aplicación iniciada
+[2025-08-08 18:18:00] Tú: Solo dime si el API funciona correctamente, si tengo conexión con la IA de Gémini
+[2025-08-08 18:18:01] IA: Si estás recibiendo respuestas de mí, entonces sí, el API funciona correctamente y tienes conexión con la IA de Gemini.
+
+[2025-08-08 18:27:26] Tú: Muéstrame una función a la que se le pase como argumento un texto y devuelva su HASH MD5 en lenguaje de programación Delphi 12 (Delphi/Pascal). No me muestres explicaciones, únicamente la función, sin ejemplos de uso
+[2025-08-08 18:27:29] IA: ```delphi
+function GetMD5Hash(const InputText: string): string;
+var
+  MD5: TIdHashMessageDigest5;
+begin
+  MD5 := TIdHashMessageDigest5.Create;
+  try
+    Result := MD5.HashStringAsHex(InputText);
+  finally
+    MD5.Free;
+  end;
+end;
+```
+

@@ -1,0 +1,5 @@
+/__pycache__/
+/build/
+/disk/
+config.json
+secret.key

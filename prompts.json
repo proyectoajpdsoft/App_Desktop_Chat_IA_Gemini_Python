@@ -1,0 +1,7 @@
+{
+  "Ejemplo": "Este es un prompt de ejemplo que puedes editar o eliminar.",
+  "Código fuente en Delphi 12 para calcular el HASH MD5 de un texto": "Muéstrame una función a la que se le pase como argumento un texto y devuelva su HASH MD5 en lenguaje de programación Delphi 12 (Delphi/Pascal). No me muestres explicaciones, únicamente la función, sin ejemplos de uso",
+  "Delphi 12 - Función ...": "Muéstrame una función a la que ... en lenguaje de programación Delphi 12 (Delphi/Pascal). No me muestres explicaciones, únicamente la función, sin ejemplos de uso",
+  "Python - Función ...": "Muéstrame una función a la que ... en lenguaje de programación Python. No me muestres explicaciones, únicamente la función, sin ejemplos de uso",
+  "JSON": "Formatea el siguiente JSON y dime si su sintaxis es correcta. No me des explicaciones, solo dime si es correcto o no. En caso de no ser correcto, muéstrame las líneas con error"
+}
